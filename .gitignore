@@ -1,0 +1,15 @@
+# Build output
+TriCore Debug (TASKING)/
+TriCore Release (TASKING)/
+*.elf
+*.hex
+*.map
+*.mdf
+*.o
+*.src
+*.d
+
+# IDE workspace metadata
+.metadata/
+.ads/
+.DS_Store
